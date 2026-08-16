@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background-color: #efc854;
+    justify-content: center;
+    display: flex;
+    justify-content: center;
+}
+.container{
+    background-color: white;
+    max-width: 300px;
+    padding: 20px;
+    border-radius: 20px;
+
+}
+.main-image{
+    width: 100%;
+    border-radius: 20px;
+    margin: 20px 0px;
+}
+.title{
+padding: 5px ;
+background-color: #efc854;
+font-size: 20px;
+font-weight: bold;
+border-radius: 10px;
+margin: 10px 0px;
+}
+.date{
+    color: rgba(0, 0, 0, 0.732);
+    font-size: 15px;
+    padding: 5px;
+    margin: 10px 0px;
+}
+h1{
+    color: black;
+    margin: 10px 0px;
+    font-size: 20px;
+    line-height: 1.16;
+}
+.discreption{
+    color: rgba(0, 0, 0, 0.59);
+font-size: 15px;
+    margin-bottom: 10px;
+}
+.auther{
+display: flex;
+align-items: center;
+gap: 5px;
+
+}
+.auther img{
+height: 35px;
+width: 35px;
+}
+.auther strong{
+    font-size: 13px;
+    font-weight: bold;
+    color: black;
+}
